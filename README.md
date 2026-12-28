@@ -1,9 +1,19 @@
-# Attendance System — Interactive Project Presentation
+# Attendance System — Interactive Design Presentation
 
-An Arabic interactive presentation on an attendance-system concept. The existing presentation takes the viewer through problem analysis, system overview, embedded hardware, connectivity, back-end, UI, database, security, integration and verification. It documents a project design rather than a verified deployed attendance service.
+**Arabic project architecture · presentation**
 
-## View the website
+An interactive Arabic presentation documenting an attendance-system concept from problem analysis to system integration.
 
-[View the existing GitHub Pages site](https://boodybo.github.io/Dalia/).
+## Presentation coverage
 
-To inspect the static version locally, open `index.html` in a modern browser and retain the adjacent asset paths. Keep existing source attributions and review third-party licensing before redistribution.
+- Problem analysis and architecture overview.
+- Embedded device hardware and connectivity.
+- Backend, interface, database, security, integration and verification concepts.
+
+## View the existing presentation
+
+[Open the published site](https://boodybo.github.io/Dalia/) or open [`index.html`](index.html) locally in a modern browser. Keep the adjacent asset structure intact.
+
+## Project scope and attribution
+
+This repository contains a presentation, not a validated deployed biometric or attendance service. Preserve team/source attribution, and review the existing media rights. The related [architecture presentation](https://github.com/boOdybo/dS) is a separate version.
